@@ -1,4 +1,4 @@
-`    function getModulosGenerales($idgrupo) {
+``    function getModulosGenerales($idgrupo) {
     	$sql = "SELECT  m.id_modulo,
                         count(*) as contador,
                         m.nom_modulo,
@@ -16,4 +16,4 @@
               ORDER BY categoria ASC, contador DESC, chk ASC";
     	$result = $this->db->query($sql, array($idgrupo, $idgrupo));
     	return $result->result_array();
-    }`
+    }``
